@@ -1,0 +1,13 @@
+# Entornos virtuales (el nombre más común es venv o env)
+venv/
+env/
+ENV/
+.env/
+virtualenv/
+
+# Extensiones de archivos de entorno
+.venv/
+bin/
+lib/
+share/
+Include/

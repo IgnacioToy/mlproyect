@@ -11,3 +11,10 @@ bin/
 lib/
 share/
 Include/
+
+.venv/
+__pycache__/
+*.pyc
+logs/*.log
+*.csv
+*.ipynb_checkpoints/
